@@ -5,8 +5,8 @@
 -->
 <p align="center">
   <picture>
-    <source media="(min-width: 768px)" srcset="https://github.com/raika10/raika10/raw/main/assets/generated/profile.svg?v=500f1607" />
-    <img src="./assets/generated/profile-mobile.svg?v=45d14eed" width="804" alt="Hello, World! Web・モバイルを中心に、幅広いアプリケーション開発に取り組んでいます。" />
+    <source media="(min-width: 768px)" srcset="https://github.com/raika10/raika10/raw/main/assets/generated/profile.svg?v=df5c7645" />
+    <img src="./assets/generated/profile-mobile.svg?v=e27776ab" width="804" alt="Hello, World! Web・モバイルを中心に、幅広いアプリケーション開発に取り組んでいます。" />
   </picture>
 </p>
 
